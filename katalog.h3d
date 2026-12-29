@@ -1,4 +1,4 @@
-EiT87t1sDD7S7JfLKbFtfVlqutUhKRXkeDQ292+3x1lSrPMJ7OGwwRCxoe2FG/827WgRVGwwJO+9F0hVmzJECQ==
+Tg+VM7jOck5h7UBlERRAmZq2hSVyKGsJ0Fbrm5/h1lBmMA/nzugt1Jsh7XAKcpR+W+b8WySM/Fg9XSeAq2M9BQ==
 {
  "format": 1,
  "launcher": {
@@ -16,20 +16,20 @@ EiT87t1sDD7S7JfLKbFtfVlqutUhKRXkeDQ292+3x1lSrPMJ7OGwwRCxoe2FG/827WgRVGwwJO+9F0hV
    "name": "Cookie Factory",
    "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
    "bild": {
-    "datei": "cookie-factory-c24d8f4653.jpg",
-    "sha256": "c24d8f4653f1af708c43994b072693a85295b3a9878a4cf5599e21e68a328268"
+    "datei": "cookie-factory-b445b8c8ae.jpg",
+    "sha256": "b445b8c8ae5b093a585d23effb4fb4ff40ee96cc9f44ced6b98499f01d21fe77"
    },
-   "version": "0.12",
-   "datum": "2026-12-29",
+   "version": "0.13",
+   "datum": "2026-12-30",
    "neu": [
-    "Ansicht frei drehen und kippen, auch beim Bauen. Wände klappen dabei weg.",
-    "Jede der vier Welten hat ihr eigenes Aussehen, und nach der vierten gibt es einen richtigen Abschluss. Danach kannst du jede Welt wieder besuchen.",
-    "Waren vom Band greifen, umlegen oder wegwerfen. Ein Zeichen zeigt, wo es klemmt."
+    "Drei neue Stufen zwischen Küche und Planet: Backstube mit Theke, Landkreis mit Eisenbahn und Tunneln, Kontinent mit Flugzeugen und Schiffen.",
+    "Orte haben eigene Wünsche: Honigkekse, Früchtekekse oder besonders frische Ware.",
+    "Die neue Leiste unten links bringt dich mit einem Klick zu jeder erreichten Stufe."
    ],
    "paket": {
-    "datei": "cookie-factory-0.12.zip",
-    "sha256": "9443f10120ec95d6d9b41cf43ad96cc5ff603bc3386d2ee7779e22d8a9d960f3",
-    "groesse": 12751449
+    "datei": "cookie-factory-0.13.zip",
+    "sha256": "c838b5808c6319bce46953eaf0c5be2b7cf7cea63f2fa45a30e897a80fa63180",
+    "groesse": 14736173
    }
   },
   {
