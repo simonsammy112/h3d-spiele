@@ -1,0 +1,56 @@
+XAdZMEu+cajGLzCpaYHU344KE+pZsT26x2bRV3rE7BKn3COiqEnlXoaUqCzvTjNw8PZPMyGAzkrRy8+ItHXeAQ==
+{
+ "format": 1,
+ "launcher": {
+  "version": "0.3.0",
+  "electron": 45,
+  "paket": {
+   "datei": "h3d-launcher-0.3.0.zip",
+   "sha256": "95e903df2898451991f1243210cb9e9dc025272da6ee838f06b96d3085e19ddf",
+   "groesse": 345772
+  }
+ },
+ "spiele": [
+  {
+   "id": "cookie-factory",
+   "name": "Cookie Factory",
+   "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
+   "bild": {
+    "datei": "cookie-factory-d861420f2d.jpg",
+    "sha256": "d861420f2d0668a1b6ce18e355b0ed5237722f1588db988eaed6a376bc16c22f"
+   },
+   "version": "0.11.1",
+   "datum": "2026-12-29",
+   "neu": [
+    "Kleine Aufräumarbeiten unter der Haube.",
+    "Seit 0.11: Küche und Halle einrichten, mit zehn neuen Farben und 24 Dekostücken."
+   ],
+   "paket": {
+    "datei": "cookie-factory-0.11.1.zip",
+    "sha256": "16dd8ecf840381e3055cf0a42cf3c0f32fb92212a0c55290646a5f3203516fca",
+    "groesse": 12737792
+   }
+  },
+  {
+   "id": "pferdehof",
+   "name": "Mein Pferdehof",
+   "kurz": "Pferde putzen, füttern und züchten, dann hinaus ins Gelände reiten.",
+   "bild": {
+    "datei": "pferdehof-5a17ce3c25.jpg",
+    "sha256": "5a17ce3c25233f870a3e8c79f3ff867fddfc4e546a1939aad2fcd5732aa9005c"
+   },
+   "version": "0.6",
+   "datum": "2026-12-29",
+   "neu": [
+    "Echte Pferdegeräusche statt berechneter Klänge",
+    "Hufschlag klingt je nach Boden anders",
+    "Jedes Pferd hat seine eigene Stimme"
+   ],
+   "paket": {
+    "datei": "pferdehof-0.6.zip",
+    "sha256": "09234ebb7be7a19f40429999f681935542560311c8d8709fe3f451deb5d6beff",
+    "groesse": 10595843
+   }
+  }
+ ]
+}
