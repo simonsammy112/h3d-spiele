@@ -1,4 +1,4 @@
-XAdZMEu+cajGLzCpaYHU344KE+pZsT26x2bRV3rE7BKn3COiqEnlXoaUqCzvTjNw8PZPMyGAzkrRy8+ItHXeAQ==
+EiT87t1sDD7S7JfLKbFtfVlqutUhKRXkeDQ292+3x1lSrPMJ7OGwwRCxoe2FG/827WgRVGwwJO+9F0hVmzJECQ==
 {
  "format": 1,
  "launcher": {
@@ -16,19 +16,20 @@ XAdZMEu+cajGLzCpaYHU344KE+pZsT26x2bRV3rE7BKn3COiqEnlXoaUqCzvTjNw8PZPMyGAzkrRy8+I
    "name": "Cookie Factory",
    "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
    "bild": {
-    "datei": "cookie-factory-d861420f2d.jpg",
-    "sha256": "d861420f2d0668a1b6ce18e355b0ed5237722f1588db988eaed6a376bc16c22f"
+    "datei": "cookie-factory-c24d8f4653.jpg",
+    "sha256": "c24d8f4653f1af708c43994b072693a85295b3a9878a4cf5599e21e68a328268"
    },
-   "version": "0.11.1",
+   "version": "0.12",
    "datum": "2026-12-29",
    "neu": [
-    "Kleine Aufräumarbeiten unter der Haube.",
-    "Seit 0.11: Küche und Halle einrichten, mit zehn neuen Farben und 24 Dekostücken."
+    "Ansicht frei drehen und kippen, auch beim Bauen. Wände klappen dabei weg.",
+    "Jede der vier Welten hat ihr eigenes Aussehen, und nach der vierten gibt es einen richtigen Abschluss. Danach kannst du jede Welt wieder besuchen.",
+    "Waren vom Band greifen, umlegen oder wegwerfen. Ein Zeichen zeigt, wo es klemmt."
    ],
    "paket": {
-    "datei": "cookie-factory-0.11.1.zip",
-    "sha256": "16dd8ecf840381e3055cf0a42cf3c0f32fb92212a0c55290646a5f3203516fca",
-    "groesse": 12737792
+    "datei": "cookie-factory-0.12.zip",
+    "sha256": "9443f10120ec95d6d9b41cf43ad96cc5ff603bc3386d2ee7779e22d8a9d960f3",
+    "groesse": 12751449
    }
   },
   {
