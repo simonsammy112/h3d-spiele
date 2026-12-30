@@ -1,4 +1,4 @@
-8psUFk5BFL9cbvf7mpx3lmOEtcMR+EJCjeKros+G09wWhL4jXkWkXuLo6ra5YTv3WTJO9HmJ/sJzPl/eo9UzAw==
+/2pWdoKWJbyPrKzqCvcnJ2TZFmTRbAtBdU5WgkKZ9uQubQxzOezMVyMl/iKzuskp/4WAU5yQ1SKjp3hagsQDCQ==
 {
  "format": 1,
  "launcher": {
@@ -19,17 +19,17 @@
     "datei": "cookie-factory-71389032e4.jpg",
     "sha256": "71389032e4ac7f5f6ad6ca2546f8df140407ee51322f5f4b485bd7069e6aedd4"
    },
-   "version": "1.0",
+   "version": "1.1",
    "datum": "2026-12-30",
    "neu": [
-    "Der Weg bis zum Finale ist runder: Ziele, Preise und Belohnungen sind neu abgestimmt, Geld bleibt auch auf dem Kontinent und dem Planeten wichtig.",
-    "Kein Stocken mehr nach dem Umbauen.",
-    "Aufgeräumte Knöpfe und eine Hilfe in Kapiteln."
+    "Neues Hauptmenü mit Fortsetzen, Neues Spiel, Spiel laden, Einstellungen, Credits und Spiel beenden.",
+    "Drei Speicherplätze mit Bild, zum Umbenennen und Löschen. Dein bisheriger Spielstand liegt auf Platz 1.",
+    "Pausenmenü mit Esc oder dem Menüknopf."
    ],
    "paket": {
-    "datei": "cookie-factory-1.0.zip",
-    "sha256": "ee1c76427eeea8bcda8bf80f54fe8a0ff9b591855d61e686728da7294814e857",
-    "groesse": 15910610
+    "datei": "cookie-factory-1.1.zip",
+    "sha256": "69bd2dad9741f40339b3610dea40ee463651e3d76aedf1caee927d60bc9a0aa5",
+    "groesse": 15933878
    }
   },
   {
