@@ -1,4 +1,4 @@
-TbBs6nh5paPYjnNsH7gFMeV7pVnNRw61DYfcgrD3HRIDZaIw+p3BOU4SMkrvIXD26xcfZSltxm8XniqRoKd0AA==
++nYllk0FwEZlB7Bfik5daNEnVYH1sJKCuCEgg70Fm4f7hNJFuxngjLOPHwlD0BcU2vdriGkFfvdbl8w7uGGgAw==
 {
  "format": 1,
  "launcher": {
@@ -16,20 +16,20 @@ TbBs6nh5paPYjnNsH7gFMeV7pVnNRw61DYfcgrD3HRIDZaIw+p3BOU4SMkrvIXD26xcfZSltxm8XniqR
    "name": "Cookie Factory",
    "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
    "bild": {
-    "datei": "cookie-factory-74f7a0f443.jpg",
-    "sha256": "74f7a0f443c594bf637e7a06849d441e0f958c8d34f72b5b199d91a50da0b0ff"
+    "datei": "cookie-factory-1d7aa0732a.jpg",
+    "sha256": "1d7aa0732a8c4bea4afa766a1cb2a2ebd4e57501a8dd5d9158a3bceca1c699ce"
    },
-   "version": "1.4",
+   "version": "1.5",
    "datum": "2026-12-30",
    "neu": [
-    "Weniger Arbeit für die Grafikkarte und weniger Arbeitsspeicher, bei gleichem Bild.",
-    "Mehr Leben in den großen Stufen: Lebkuchenleute vor den Häusern, Vögel und ein Heißluftballon.",
-    "Die automatische Grafik geht wieder hoch, wenn das Spiel lange flüssig läuft."
+    "Stammgäste in der Backstube: Sie wollen dreimal dieselbe Sorte und geben Trinkgeld.",
+    "Acht zufriedene Gäste bringen ein neues Rezept mit: Kekstorten vom Tortentisch.",
+    "Drei neue Erfolge."
    ],
    "paket": {
-    "datei": "cookie-factory-1.4.zip",
-    "sha256": "9a9b8ba86b556467b21c7501caa738aaeddbed163a479ac35872d66ff9b068e7",
-    "groesse": 19377983
+    "datei": "cookie-factory-1.5.zip",
+    "sha256": "687e89119252288d135f9a3ad43464918cf247b7c25c0d9c9a637685cfc8a25f",
+    "groesse": 19665590
    }
   },
   {
