@@ -1,4 +1,4 @@
-3GwUl1UjJ6PUzg4F8NBSuQGQj4qLPkFkonG1d1aPTAzJGx1R5ZVX+bHt6f0Zz88xV4NFzFO8fbZgctTgu62WAg==
+8psUFk5BFL9cbvf7mpx3lmOEtcMR+EJCjeKros+G09wWhL4jXkWkXuLo6ra5YTv3WTJO9HmJ/sJzPl/eo9UzAw==
 {
  "format": 1,
  "launcher": {
@@ -16,20 +16,20 @@
    "name": "Cookie Factory",
    "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
    "bild": {
-    "datei": "cookie-factory-b3cb68c19a.jpg",
-    "sha256": "b3cb68c19a310eba5e73abb7ba0491b6648d45556e24a86112090b6f75ac3160"
+    "datei": "cookie-factory-71389032e4.jpg",
+    "sha256": "71389032e4ac7f5f6ad6ca2546f8df140407ee51322f5f4b485bd7069e6aedd4"
    },
-   "version": "0.15",
+   "version": "1.0",
    "datum": "2026-12-30",
    "neu": [
-    "Vier Jahreszeiten mit eigenem Wetter, Licht und Festschmuck. Sie folgen dem Kalender, in den Einstellungen kannst du sie wählen oder ausschalten.",
-    "Zwölf Festaufträge mit eigenen Regeln, unter Bestellungen beim Reiter Feste.",
-    "Zwölf Dekostücke als Geschenke für Feststerne."
+    "Der Weg bis zum Finale ist runder: Ziele, Preise und Belohnungen sind neu abgestimmt, Geld bleibt auch auf dem Kontinent und dem Planeten wichtig.",
+    "Kein Stocken mehr nach dem Umbauen.",
+    "Aufgeräumte Knöpfe und eine Hilfe in Kapiteln."
    ],
    "paket": {
-    "datei": "cookie-factory-0.15.zip",
-    "sha256": "87e06b2840893e0bf3af15715dccd27a291f5aabee210a09f7737efd98e57e86",
-    "groesse": 15909583
+    "datei": "cookie-factory-1.0.zip",
+    "sha256": "ee1c76427eeea8bcda8bf80f54fe8a0ff9b591855d61e686728da7294814e857",
+    "groesse": 15910610
    }
   },
   {
