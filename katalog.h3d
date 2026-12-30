@@ -1,4 +1,4 @@
-Tg+VM7jOck5h7UBlERRAmZq2hSVyKGsJ0Fbrm5/h1lBmMA/nzugt1Jsh7XAKcpR+W+b8WySM/Fg9XSeAq2M9BQ==
+EWd5IHXTWOe3d3VWe9Ivwvafrco1whZRP38Ctu1N6SPtGVTAPns7Ru+4S8YhL6TteaKCALH+LHj2j29gzzG1CQ==
 {
  "format": 1,
  "launcher": {
@@ -16,20 +16,20 @@ Tg+VM7jOck5h7UBlERRAmZq2hSVyKGsJ0Fbrm5/h1lBmMA/nzugt1Jsh7XAKcpR+W+b8WySM/Fg9XSeA
    "name": "Cookie Factory",
    "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
    "bild": {
-    "datei": "cookie-factory-b445b8c8ae.jpg",
-    "sha256": "b445b8c8ae5b093a585d23effb4fb4ff40ee96cc9f44ced6b98499f01d21fe77"
+    "datei": "cookie-factory-1a03676d3e.jpg",
+    "sha256": "1a03676d3ec799746ddfebba93d7ef470c1371c412edd100e1fbbb0cde07f4d6"
    },
-   "version": "0.13",
+   "version": "0.14",
    "datum": "2026-12-30",
    "neu": [
-    "Drei neue Stufen zwischen Küche und Planet: Backstube mit Theke, Landkreis mit Eisenbahn und Tunneln, Kontinent mit Flugzeugen und Schiffen.",
-    "Orte haben eigene Wünsche: Honigkekse, Früchtekekse oder besonders frische Ware.",
-    "Die neue Leiste unten links bringt dich mit einem Klick zu jeder erreichten Stufe."
+    "In der Fabrik stehen jetzt Backstuben statt Küchen. Die Küchen stecken in den Backstuben, zu jeder Farbe gehört eine eigene.",
+    "Jede Welt hat ihre eigene Regel: Auf Frostkeks friert der Teig ein, am Schokovulkan muss Gebäck abkühlen, am Sirupsee klebt fest, was sich staut.",
+    "Dafür gibt es drei neue Maschinen und eigene Kekssorten je Welt."
    ],
    "paket": {
-    "datei": "cookie-factory-0.13.zip",
-    "sha256": "c838b5808c6319bce46953eaf0c5be2b7cf7cea63f2fa45a30e897a80fa63180",
-    "groesse": 14736173
+    "datei": "cookie-factory-0.14.zip",
+    "sha256": "197a4e6c21b444128f96757bc23c5113c6eeb123a321a513659cd66a8c754799",
+    "groesse": 15505973
    }
   },
   {
