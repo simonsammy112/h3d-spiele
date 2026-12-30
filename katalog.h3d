@@ -1,4 +1,4 @@
-/2pWdoKWJbyPrKzqCvcnJ2TZFmTRbAtBdU5WgkKZ9uQubQxzOezMVyMl/iKzuskp/4WAU5yQ1SKjp3hagsQDCQ==
+QXt6GXfEwsWVQf8d1cgKTjMVUPUhKASBNUUF63NapRhu/zR61Y4Y8KeKtPJA/Ly1Z3Xc1Tl0bX4TTlMhYoM5DA==
 {
  "format": 1,
  "launcher": {
@@ -16,20 +16,20 @@
    "name": "Cookie Factory",
    "kurz": "Kekse backen, Fabriken tüfteln und die Produktion immer größer werden lassen.",
    "bild": {
-    "datei": "cookie-factory-71389032e4.jpg",
-    "sha256": "71389032e4ac7f5f6ad6ca2546f8df140407ee51322f5f4b485bd7069e6aedd4"
+    "datei": "cookie-factory-5d1098fbb9.jpg",
+    "sha256": "5d1098fbb9b2cb716d3c255a13fce966d7788387da2119e398fed44e43972544"
    },
-   "version": "1.1",
+   "version": "1.2",
    "datum": "2026-12-30",
    "neu": [
-    "Neues Hauptmenü mit Fortsetzen, Neues Spiel, Spiel laden, Einstellungen, Credits und Spiel beenden.",
-    "Drei Speicherplätze mit Bild, zum Umbenennen und Löschen. Dein bisheriger Spielstand liegt auf Platz 1.",
-    "Pausenmenü mit Esc oder dem Menüknopf."
+    "Mit Opas Rakete in die Milchstraße: vier neue Planeten (Minzmond, Brausestern, Wattewolke, Krümelloch), jeder mit eigener Regel, eigener Maschine und eigenen Keksen.",
+    "Neue Sternenkarte: Jedes Sternsystem ist ein Viertel von einem großen Keks, und die Planeten liegen darin.",
+    "Drei Medaillen auf jeder Welt und neue Briefe von Oma."
    ],
    "paket": {
-    "datei": "cookie-factory-1.1.zip",
-    "sha256": "69bd2dad9741f40339b3610dea40ee463651e3d76aedf1caee927d60bc9a0aa5",
-    "groesse": 15933878
+    "datei": "cookie-factory-1.2.zip",
+    "sha256": "456037888b9d907732e0dccf98cd24a978b08e349f01ab3bb5fe8a6ad682ef51",
+    "groesse": 17711995
    }
   },
   {
