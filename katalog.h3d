@@ -1,13 +1,13 @@
-+nYllk0FwEZlB7Bfik5daNEnVYH1sJKCuCEgg70Fm4f7hNJFuxngjLOPHwlD0BcU2vdriGkFfvdbl8w7uGGgAw==
+2k92ODYor+up1G3AE7zClyaV+4/uJ29iVt/KW9GKyOMBfrlxDmQFYBkz0UOKHJQB5QL4npi2ydKm0sL1ZFw2Bw==
 {
  "format": 1,
  "launcher": {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "electron": 45,
   "paket": {
-   "datei": "h3d-launcher-0.3.0.zip",
-   "sha256": "95e903df2898451991f1243210cb9e9dc025272da6ee838f06b96d3085e19ddf",
-   "groesse": 345772
+   "datei": "h3d-launcher-0.4.0.zip",
+   "sha256": "6047e64d415f627d9f1a8896db87aa6476d3204411ea3f868777b5c02d892396",
+   "groesse": 348961
   }
  },
  "spiele": [
@@ -19,6 +19,76 @@
     "datei": "cookie-factory-1d7aa0732a.jpg",
     "sha256": "1d7aa0732a8c4bea4afa766a1cb2a2ebd4e57501a8dd5d9158a3bceca1c699ce"
    },
+   "medien": [
+    {
+     "art": "video",
+     "titel": "Trailer",
+     "datei": "cookie-factory-1a4e5fe68d.mp4",
+     "sha256": "1a4e5fe68d7481572392a6d1ad969fa8082346e6a6cd208e70543c452250b179",
+     "groesse": 35830555,
+     "bild": {
+      "datei": "cookie-factory-1e3e357b41.jpg",
+      "sha256": "1e3e357b418a59ce54c046010dddbc16522303aa1eaad93656991fb809d731a0",
+      "groesse": 174325
+     }
+    },
+    {
+     "art": "bild",
+     "titel": "Willkommen in Omas Küche, hier beginnt deine Keksfabrik.",
+     "datei": "cookie-factory-54d9971550.jpg",
+     "sha256": "54d99715501863edecf73e5bece654d8f0dff897511913b282a41294ebdbfc43",
+     "groesse": 769414
+    },
+    {
+     "art": "bild",
+     "titel": "Stammgäste warten an der Theke auf frische Kekse.",
+     "datei": "cookie-factory-5f80aaf3d9.jpg",
+     "sha256": "5f80aaf3d984ab5c237473f8563571653a88b010a79375f95307c8e96b31d13d",
+     "groesse": 747316
+    },
+    {
+     "art": "bild",
+     "titel": "Aus der kleinen Küche wird eine ganze Keksstadt.",
+     "datei": "cookie-factory-8bb3e6403c.jpg",
+     "sha256": "8bb3e6403c0cc1795bd472c64463f25b3728536d7934504b85f7a61b41f366d9",
+     "groesse": 754242
+    },
+    {
+     "art": "bild",
+     "titel": "Am Ende versorgst du einen ganzen Planeten in Keksform.",
+     "datei": "cookie-factory-9dc29b3da1.jpg",
+     "sha256": "9dc29b3da1873594218abf32e4969ae0d59c7bd433b42d54829f8b044355ca45",
+     "groesse": 484881
+    },
+    {
+     "art": "bild",
+     "titel": "Mit der Keksrakete geht es weiter zu neuen Welten.",
+     "datei": "cookie-factory-a4576a0a1e.jpg",
+     "sha256": "a4576a0a1eb4b7ed60158aaf04493129220b64b8cc53f255651e172c937b3cda",
+     "groesse": 461750
+    },
+    {
+     "art": "bild",
+     "titel": "Auf dem Frostkeks ist alles verschneit und der Teig friert ein.",
+     "datei": "cookie-factory-f3f9d61e23.jpg",
+     "sha256": "f3f9d61e23fa4f738e6ec3a66e3d96907be36a53a7ace6109627f7bc8e2c999b",
+     "groesse": 784499
+    },
+    {
+     "art": "bild",
+     "titel": "Manchmal schläft die Katze mitten auf dem Band.",
+     "datei": "cookie-factory-7f57de987e.jpg",
+     "sha256": "7f57de987e0272eec72acf133e0cb9655cf692d2f41ae2731f5d1715be887128",
+     "groesse": 746210
+    },
+    {
+     "art": "bild",
+     "titel": "Frisch aus dem Ofen rollen die Kekse zum Schokobrunnen.",
+     "datei": "cookie-factory-4ac26a8f11.jpg",
+     "sha256": "4ac26a8f116de09911be78f4407457fed9ad749bc1bce3f0e89c103ebc33342f",
+     "groesse": 777532
+    }
+   ],
    "version": "1.5",
    "datum": "2026-12-30",
    "neu": [
